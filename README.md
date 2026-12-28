@@ -1,6 +1,9 @@
 # Karthikeya Vadlamudi portfolio
 Plain HTML, CSS and JavaScript. No build step.
 
+## Live site
+https://karthikeyaportfolio-delta.vercel.app/
+
 ## Run
 `python -m http.server` in this folder, then open http://localhost:8000
 
